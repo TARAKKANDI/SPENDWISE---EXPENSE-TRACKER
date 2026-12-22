@@ -1,1 +1,9 @@
+# Compiled Java files
+out/
 *.class
+
+# SQLite database
+*.db
+
+# IDE files
+.vscode/
